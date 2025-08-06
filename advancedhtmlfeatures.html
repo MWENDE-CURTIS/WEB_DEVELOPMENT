@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An HTML5 project showcasing lists, tables, media, and native form validation." />
+  <meta name="author" content="Your Name" />
+  <title>HTML5 Enhanced Form Page</title>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5: Lists, Tables, Media & Forms</h1>
+    <p>This page demonstrates advanced HTML5 features including media, structured content, and a fully validated form.</p>
+  </header>
+
+  <main>
+
+    <!-- Section: List Example -->
+    <section aria-labelledby="list-example">
+      <h2 id="list-example">Popular Web Development Technologies</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Python (for backend)</li>
+      </ul>
+
+      <h3>Steps to Build a Simple Web Page</h3>
+      <ol>
+        <li>Plan the layout</li>
+        <li>Create semantic structure using HTML5</li>
+        <li>Add styles with CSS</li>
+        <li>Enhance with JavaScript</li>
+        <li>Test and validate</li>
+      </ol>
+    </section>
+
+    <!-- Section: Table Example -->
+    <section aria-labelledby="table-example">
+      <h2 id="table-example">Course Schedule</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Topic</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>HTML & Accessibility</td>
+            <td>10:00 AM - 12:00 PM</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>CSS Layouts</td>
+            <td>2:00 PM - 4:00 PM</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>HTML5 Forms</td>
+            <td>9:00 AM - 11:00 AM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section: Media Embeds -->
+    <section aria-labelledby="media-content">
+      <h2 id="media-content">Watch & Listen</h2>
+
+      <article>
+        <h3>HTML5 Introduction Video</h3>
+        <video controls width="480">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </article>
+
+      <article>
+        <h3>HTML5 Audio Sample</h3>
+        <audio controls>
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </article>
+
+      <article>
+        <h3>HTML5 Semantic Image</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" alt="HTML5 logo" width="200" />
+      </article>
+    </section>
+
+    <!-- Section: Form with Native HTML5 Validation -->
+    <section aria-labelledby="signup-form">
+      <h2 id="signup-form">Register for Updates</h2>
+
+      <form action="#" method="post" autocomplete="on">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="fullname">Full Name:</label><br />
+          <input type="text" id="fullname" name="fullname" required placeholder="Jane Doe" /><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required placeholder="example@email.com" /><br /><br />
+
+          <label for="age">Age:</label><br />
+          <input type="number" id="age" name="age" min="13" max="120" required /><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Setup</legend>
+
+          <label for="username">Username:</label><br />
+          <input type="text" id="username" name="username" required minlength="4" maxlength="15" /><br /><br />
+
+          <label for="password">Password:</label><br />
+          <input type="password" id="password" name="password" required minlength="6" pattern="[A-Za-z0-9]{6,}" /><br />
+          <small>Password must be at least 6 characters long and contain only letters or numbers.</small><br /><br />
+
+          <label for="dob">Date of Birth:</label><br />
+          <input type="date" id="dob" name="dob" required /><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <label for="language">Favorite Language:</label><br />
+          <select id="language" name="language" required>
+            <option value="">--Choose One--</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+          </select><br /><br />
+
+          <label>
+            <input type="checkbox" name="newsletter" checked readonly />
+            Subscribe to newsletter
+          </label><br /><br />
+
+          <label>
+            <input type="radio" name="experience" value="beginner" required />
+            Beginner
+          </label><br />
+          <label>
+            <input type="radio" name="experience" value="intermediate" />
+            Intermediate
+          </label><br />
+          <label>
+            <input type="radio" name="experience" value="advanced" />
+            Advanced
+          </label><br /><br />
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Your Name. Built with pure HTML5.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
